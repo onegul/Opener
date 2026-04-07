@@ -1,4 +1,4 @@
-package co.gul.opener.domain.model
+package co.gul.opener.core.data.model
 
 data class UserProfile(
     val id: String,
