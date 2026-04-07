@@ -1,4 +1,4 @@
-package co.gul.opener.core.data.model
+package co.gul.opener.core.model
 
 /**
  * Discovery state of the local device.

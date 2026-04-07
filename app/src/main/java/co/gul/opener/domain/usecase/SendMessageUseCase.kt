@@ -1,6 +1,6 @@
 package co.gul.opener.domain.usecase
 
-import co.gul.opener.core.data.model.Message
+import co.gul.opener.core.model.Message
 import co.gul.opener.core.data.repository.DiscoveryRepository
 import co.gul.opener.core.data.repository.MessageRepository
 import co.gul.opener.core.data.repository.ProfileRepository

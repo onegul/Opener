@@ -1,21 +1,14 @@
 package co.gul.opener.core.data.model
 
-/**
- * Represents a single chat message.
- */
-data class Message(
-    val id: String,
-    val conversationId: String,
-    val senderId: String,
-    val text: String,
-    val timestamp: Long,
-    val isOutgoing: Boolean,
-    val status: MessageStatus = MessageStatus.SENT
-)
+import co.gul.opener.core.database.model.MessageEntity
+import co.gul.opener.core.model.Message
 
-enum class MessageStatus {
-    SENDING,
-    SENT,
-    DELIVERED,
-    FAILED
-}
+fun Message.asEntity() = MessageEntity(
+    id = id,
+    conversationId = conversationId,
+    senderId = senderId,
+    text = text,
+    timestamp = timestamp,
+    isOutgoing = isOutgoing,
+    status = status.name
+)

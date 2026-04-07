@@ -1,6 +1,6 @@
 package co.gul.opener.core.data.repository
 
-import co.gul.opener.core.data.model.UserProfile
+import co.gul.opener.core.model.UserProfile
 import kotlinx.coroutines.flow.Flow
 
 interface ProfileRepository {

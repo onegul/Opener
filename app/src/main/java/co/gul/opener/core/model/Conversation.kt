@@ -1,4 +1,4 @@
-package co.gul.opener.core.data.model
+package co.gul.opener.core.model
 
 /**
  * Represents a conversation thread with a peer.

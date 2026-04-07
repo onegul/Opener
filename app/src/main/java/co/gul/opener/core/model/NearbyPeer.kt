@@ -1,4 +1,4 @@
-package co.gul.opener.core.data.model
+package co.gul.opener.core.model
 
 import android.os.Parcelable
 import kotlinx.parcelize.Parcelize
