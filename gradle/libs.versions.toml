@@ -5,6 +5,7 @@ ksp = "2.3.6"
 hilt = "2.59.2"
 googleServices = "4.4.4"
 coreKtx = "1.18.0"
+androidxCoreSplashscreen = "1.0.1"
 activityCompose = "1.13.0"
 lifecycle = "2.10.0"
 navigation = "2.9.7"
@@ -21,6 +22,7 @@ espressoCore = "3.7.0"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-core-splashscreen = { group = "androidx.core", name = "core-splashscreen", version.ref = "androidxCoreSplashscreen" }
 androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
 lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycle" }
 lifecycle-service = { group = "androidx.lifecycle", name = "lifecycle-service", version.ref = "lifecycle" }
